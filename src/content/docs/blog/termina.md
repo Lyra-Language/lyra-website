@@ -1,5 +1,5 @@
 ---
-title: "Termina: a lightweight Warp-style terminal, written in my own language"
+title: "Termina: a lightweight Warp-style terminal, written in Lyra"
 date: 2026-12-16
 tags:
   - termina
